@@ -1,6 +1,6 @@
 //
 //  ViewController.swift
-//  Note2Text
+//  Note2Quiz
 //
 //  Created by Anshuman Kumar on 19/01/26.
 //

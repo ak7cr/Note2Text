@@ -1,13 +1,13 @@
 //
-//  Note2TextUITests.swift
-//  Note2TextUITests
+//  Note2QuizUITests.swift
+//  Note2QuizUITests
 //
 //  Created by Anshuman Kumar on 19/01/26.
 //
 
 import XCTest
 
-final class Note2TextUITests: XCTestCase {
+final class Note2QuizUITests: XCTestCase {
 
     override func setUpWithError() throws {
         // Put setup code here. This method is called before the invocation of each test method in the class.

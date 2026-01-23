@@ -1,13 +1,13 @@
 //
-//  Note2TextUITestsLaunchTests.swift
-//  Note2TextUITests
+//  Note2QuizUITestsLaunchTests.swift
+//  Note2QuizUITests
 //
 //  Created by Anshuman Kumar on 19/01/26.
 //
 
 import XCTest
 
-final class Note2TextUITestsLaunchTests: XCTestCase {
+final class Note2QuizUITestsLaunchTests: XCTestCase {
 
     override class var runsForEachTargetApplicationUIConfiguration: Bool {
         true

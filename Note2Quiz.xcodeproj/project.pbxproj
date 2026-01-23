@@ -12,50 +12,50 @@
 			containerPortal = 21B9B7512F1D9CA80057FC48 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 21B9B7582F1D9CA80057FC48;
-			remoteInfo = Note2Text;
+			remoteInfo = Note2Quiz;
 		};
 		21B9B77A2F1D9CAA0057FC48 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 21B9B7512F1D9CA80057FC48 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 21B9B7582F1D9CA80057FC48;
-			remoteInfo = Note2Text;
+			remoteInfo = Note2Quiz;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		21B9B7592F1D9CA80057FC48 /* Note2Text.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Note2Text.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		21B9B76F2F1D9CAA0057FC48 /* Note2TextTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Note2TextTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		21B9B7792F1D9CAA0057FC48 /* Note2TextUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Note2TextUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		21B9B7592F1D9CA80057FC48 /* Note2Quiz.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Note2Quiz.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		21B9B76F2F1D9CAA0057FC48 /* Note2QuizTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Note2QuizTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		21B9B7792F1D9CAA0057FC48 /* Note2QuizUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Note2QuizUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		21B9B7812F1D9CAA0057FC48 /* Exceptions for "Note2Text" folder in "Note2Text" target */ = {
+		21B9B7812F1D9CAA0057FC48 /* Exceptions for "Note2Quiz" folder in "Note2Quiz" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = 21B9B7582F1D9CA80057FC48 /* Note2Text */;
+			target = 21B9B7582F1D9CA80057FC48 /* Note2Quiz */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		21B9B75B2F1D9CA80057FC48 /* Note2Text */ = {
+		21B9B75B2F1D9CA80057FC48 /* Note2Quiz */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				21B9B7812F1D9CAA0057FC48 /* Exceptions for "Note2Text" folder in "Note2Text" target */,
+				21B9B7812F1D9CAA0057FC48 /* Exceptions for "Note2Quiz" folder in "Note2Quiz" target */,
 			);
-			path = Note2Text;
+			path = Note2Quiz;
 			sourceTree = "<group>";
 		};
-		21B9B7722F1D9CAA0057FC48 /* Note2TextTests */ = {
+		21B9B7722F1D9CAA0057FC48 /* Note2QuizTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Note2TextTests;
+			path = Note2QuizTests;
 			sourceTree = "<group>";
 		};
-		21B9B77C2F1D9CAA0057FC48 /* Note2TextUITests */ = {
+		21B9B77C2F1D9CAA0057FC48 /* Note2QuizUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Note2TextUITests;
+			path = Note2QuizUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -88,9 +88,9 @@
 		21B9B7502F1D9CA80057FC48 = {
 			isa = PBXGroup;
 			children = (
-				21B9B75B2F1D9CA80057FC48 /* Note2Text */,
-				21B9B7722F1D9CAA0057FC48 /* Note2TextTests */,
-				21B9B77C2F1D9CAA0057FC48 /* Note2TextUITests */,
+				21B9B75B2F1D9CA80057FC48 /* Note2Quiz */,
+				21B9B7722F1D9CAA0057FC48 /* Note2QuizTests */,
+				21B9B77C2F1D9CAA0057FC48 /* Note2QuizUITests */,
 				21B9B75A2F1D9CA80057FC48 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -98,9 +98,9 @@
 		21B9B75A2F1D9CA80057FC48 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				21B9B7592F1D9CA80057FC48 /* Note2Text.app */,
-				21B9B76F2F1D9CAA0057FC48 /* Note2TextTests.xctest */,
-				21B9B7792F1D9CAA0057FC48 /* Note2TextUITests.xctest */,
+				21B9B7592F1D9CA80057FC48 /* Note2Quiz.app */,
+				21B9B76F2F1D9CAA0057FC48 /* Note2QuizTests.xctest */,
+				21B9B7792F1D9CAA0057FC48 /* Note2QuizUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -108,9 +108,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		21B9B7582F1D9CA80057FC48 /* Note2Text */ = {
+		21B9B7582F1D9CA80057FC48 /* Note2Quiz */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 21B9B7822F1D9CAA0057FC48 /* Build configuration list for PBXNativeTarget "Note2Text" */;
+			buildConfigurationList = 21B9B7822F1D9CAA0057FC48 /* Build configuration list for PBXNativeTarget "Note2Quiz" */;
 			buildPhases = (
 				21B9B7552F1D9CA80057FC48 /* Sources */,
 				21B9B7562F1D9CA80057FC48 /* Frameworks */,
@@ -121,18 +121,18 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				21B9B75B2F1D9CA80057FC48 /* Note2Text */,
+				21B9B75B2F1D9CA80057FC48 /* Note2Quiz */,
 			);
-			name = Note2Text;
+			name = Note2Quiz;
 			packageProductDependencies = (
 			);
-			productName = Note2Text;
-			productReference = 21B9B7592F1D9CA80057FC48 /* Note2Text.app */;
+			productName = Note2Quiz;
+			productReference = 21B9B7592F1D9CA80057FC48 /* Note2Quiz.app */;
 			productType = "com.apple.product-type.application";
 		};
-		21B9B76E2F1D9CAA0057FC48 /* Note2TextTests */ = {
+		21B9B76E2F1D9CAA0057FC48 /* Note2QuizTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 21B9B7872F1D9CAA0057FC48 /* Build configuration list for PBXNativeTarget "Note2TextTests" */;
+			buildConfigurationList = 21B9B7872F1D9CAA0057FC48 /* Build configuration list for PBXNativeTarget "Note2QuizTests" */;
 			buildPhases = (
 				21B9B76B2F1D9CAA0057FC48 /* Sources */,
 				21B9B76C2F1D9CAA0057FC48 /* Frameworks */,
@@ -144,18 +144,18 @@
 				21B9B7712F1D9CAA0057FC48 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				21B9B7722F1D9CAA0057FC48 /* Note2TextTests */,
+				21B9B7722F1D9CAA0057FC48 /* Note2QuizTests */,
 			);
-			name = Note2TextTests;
+			name = Note2QuizTests;
 			packageProductDependencies = (
 			);
-			productName = Note2TextTests;
-			productReference = 21B9B76F2F1D9CAA0057FC48 /* Note2TextTests.xctest */;
+			productName = Note2QuizTests;
+			productReference = 21B9B76F2F1D9CAA0057FC48 /* Note2QuizTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		21B9B7782F1D9CAA0057FC48 /* Note2TextUITests */ = {
+		21B9B7782F1D9CAA0057FC48 /* Note2QuizUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 21B9B78A2F1D9CAA0057FC48 /* Build configuration list for PBXNativeTarget "Note2TextUITests" */;
+			buildConfigurationList = 21B9B78A2F1D9CAA0057FC48 /* Build configuration list for PBXNativeTarget "Note2QuizUITests" */;
 			buildPhases = (
 				21B9B7752F1D9CAA0057FC48 /* Sources */,
 				21B9B7762F1D9CAA0057FC48 /* Frameworks */,
@@ -167,13 +167,13 @@
 				21B9B77B2F1D9CAA0057FC48 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				21B9B77C2F1D9CAA0057FC48 /* Note2TextUITests */,
+				21B9B77C2F1D9CAA0057FC48 /* Note2QuizUITests */,
 			);
-			name = Note2TextUITests;
+			name = Note2QuizUITests;
 			packageProductDependencies = (
 			);
-			productName = Note2TextUITests;
-			productReference = 21B9B7792F1D9CAA0057FC48 /* Note2TextUITests.xctest */;
+			productName = Note2QuizUITests;
+			productReference = 21B9B7792F1D9CAA0057FC48 /* Note2QuizUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -199,7 +199,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 21B9B7542F1D9CA80057FC48 /* Build configuration list for PBXProject "Note2Text" */;
+			buildConfigurationList = 21B9B7542F1D9CA80057FC48 /* Build configuration list for PBXProject "Note2Quiz" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -213,9 +213,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				21B9B7582F1D9CA80057FC48 /* Note2Text */,
-				21B9B76E2F1D9CAA0057FC48 /* Note2TextTests */,
-				21B9B7782F1D9CAA0057FC48 /* Note2TextUITests */,
+				21B9B7582F1D9CA80057FC48 /* Note2Quiz */,
+				21B9B76E2F1D9CAA0057FC48 /* Note2QuizTests */,
+				21B9B7782F1D9CAA0057FC48 /* Note2QuizUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -271,12 +271,12 @@
 /* Begin PBXTargetDependency section */
 		21B9B7712F1D9CAA0057FC48 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 21B9B7582F1D9CA80057FC48 /* Note2Text */;
+			target = 21B9B7582F1D9CA80057FC48 /* Note2Quiz */;
 			targetProxy = 21B9B7702F1D9CAA0057FC48 /* PBXContainerItemProxy */;
 		};
 		21B9B77B2F1D9CAA0057FC48 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 21B9B7582F1D9CA80057FC48 /* Note2Text */;
+			target = 21B9B7582F1D9CA80057FC48 /* Note2Quiz */;
 			targetProxy = 21B9B77A2F1D9CAA0057FC48 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -291,7 +291,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = N4Q4X32Y29;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = Note2Text/Info.plist;
+				INFOPLIST_FILE = Note2Quiz/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -302,7 +302,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = ak.Note2Text;
+				PRODUCT_BUNDLE_IDENTIFIER = ak.Note2Quiz;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -319,7 +319,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = N4Q4X32Y29;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = Note2Text/Info.plist;
+				INFOPLIST_FILE = Note2Quiz/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -330,7 +330,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = ak.Note2Text;
+				PRODUCT_BUNDLE_IDENTIFIER = ak.Note2Quiz;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -469,12 +469,12 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = ak.Note2TextTests;
+				PRODUCT_BUNDLE_IDENTIFIER = ak.Note2QuizTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Note2Text.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Note2Text";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Note2Quiz.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Note2Quiz";
 			};
 			name = Debug;
 		};
@@ -488,12 +488,12 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = ak.Note2TextTests;
+				PRODUCT_BUNDLE_IDENTIFIER = ak.Note2QuizTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Note2Text.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Note2Text";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Note2Quiz.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Note2Quiz";
 			};
 			name = Release;
 		};
@@ -505,12 +505,12 @@
 				DEVELOPMENT_TEAM = N4Q4X32Y29;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = ak.Note2TextUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = ak.Note2QuizUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = Note2Text;
+				TEST_TARGET_NAME = Note2Quiz;
 			};
 			name = Debug;
 		};
@@ -522,19 +522,19 @@
 				DEVELOPMENT_TEAM = N4Q4X32Y29;
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = ak.Note2TextUITests;
+				PRODUCT_BUNDLE_IDENTIFIER = ak.Note2QuizUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = Note2Text;
+				TEST_TARGET_NAME = Note2Quiz;
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		21B9B7542F1D9CA80057FC48 /* Build configuration list for PBXProject "Note2Text" */ = {
+		21B9B7542F1D9CA80057FC48 /* Build configuration list for PBXProject "Note2Quiz" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				21B9B7852F1D9CAA0057FC48 /* Debug */,
@@ -543,7 +543,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		21B9B7822F1D9CAA0057FC48 /* Build configuration list for PBXNativeTarget "Note2Text" */ = {
+		21B9B7822F1D9CAA0057FC48 /* Build configuration list for PBXNativeTarget "Note2Quiz" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				21B9B7832F1D9CAA0057FC48 /* Debug */,
@@ -552,7 +552,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		21B9B7872F1D9CAA0057FC48 /* Build configuration list for PBXNativeTarget "Note2TextTests" */ = {
+		21B9B7872F1D9CAA0057FC48 /* Build configuration list for PBXNativeTarget "Note2QuizTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				21B9B7882F1D9CAA0057FC48 /* Debug */,
@@ -561,7 +561,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		21B9B78A2F1D9CAA0057FC48 /* Build configuration list for PBXNativeTarget "Note2TextUITests" */ = {
+		21B9B78A2F1D9CAA0057FC48 /* Build configuration list for PBXNativeTarget "Note2QuizUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				21B9B78B2F1D9CAA0057FC48 /* Debug */,
