@@ -2,29 +2,29 @@
 
 A privacy-first learning app that transforms study notes into interactive flashcards and quizzes. Built entirely with SwiftUI for the Swift Student Challenge.
 
-## 🌟 Features
+##  Features
 
-### 📱 Core Functionality
+###  Core Functionality
 - **Today's Special**: Daily curated quiz with 3 random questions from 10 educational topics
 - **Notes to Learning**: Paste study notes and generate 5 flashcards + 5 quiz questions
 - **Flashcards**: Swipeable cards with smooth flip animation
 - **Interactive Quiz**: Multiple-choice questions with instant feedback and scoring
 - **Continue Learning**: Quick access to last generated content
 
-### 🔒 Privacy First
+###  Privacy First
 - **100% Offline**: No internet connection required
 - **Local Processing**: All AI/NLP happens on-device
 - **No Data Collection**: Your notes never leave your device
 - **UserDefaults Storage**: Simple local persistence
 
-### 🎨 User Experience
+###  User Experience
 - Clean, modern SwiftUI design
 - Smooth animations and transitions
 - Support for both light and dark mode
 - Accessible design with clear typography
 - iPad and iPhone compatible
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 Note2Quiz/
@@ -42,7 +42,7 @@ Note2Quiz/
 └── README.md                    # This file
 ```
 
-## 🧠 How It Works
+##  How It Works
 
 ### Daily Special Algorithm
 Uses deterministic randomness based on date (YYYY-MM-DD):
@@ -79,7 +79,7 @@ Uses deterministic randomness based on date (YYYY-MM-DD):
 - For short inputs: generic questions from keywords
 - Ensures app never crashes on insufficient content
 
-## 🎯 Technical Highlights
+##  Technical Highlights
 
 ### SwiftUI Architecture (MVVM)
 - **Models**: Clean data structures with Codable
@@ -99,7 +99,7 @@ Uses deterministic randomness based on date (YYYY-MM-DD):
 - Smooth 60fps animations
 - Memory efficient
 
-## 🚀 How to Run
+##  How to Run
 
 ### Option 1: Swift Playgrounds (Recommended for WWDC)
 1. Copy all `.swift` files into Swift Playgrounds
@@ -111,7 +111,7 @@ Uses deterministic randomness based on date (YYYY-MM-DD):
 2. Add all files to project
 3. Build and run on simulator or device
 
-## 📚 Educational Topics (Curated Data)
+##  Educational Topics (Curated Data)
 
 1. SwiftUI Basics
 2. iOS Development
@@ -126,7 +126,7 @@ Uses deterministic randomness based on date (YYYY-MM-DD):
 
 Each topic contains 15+ multiple-choice questions with explanations.
 
-## 🎓 Swift Student Challenge Alignment
+##  Swift Student Challenge Alignment
 
 ### Innovation
 - Novel approach to study tools with on-device NLP
@@ -147,7 +147,7 @@ Each topic contains 15+ multiple-choice questions with explanations.
 - Instant feedback motivates learning
 - Beautiful gradient designs
 
-## 🔮 Future Enhancements (Optional)
+##  Future Enhancements (Optional)
 
 - [ ] Spaced repetition algorithm
 - [ ] Study streak tracking
